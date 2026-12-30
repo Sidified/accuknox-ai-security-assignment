@@ -3,3 +3,6 @@
 - A1: No books API was given, so I use the public Open Library API.
 - A2: No student scores API was given, so I serve sample scores from a small local FastAPI app and fetch them over HTTP.
 - A3: In the CSV import, email is treated as the unique identifier for a user.
+- A4: "Publication year" means the year the book was first published (Open Library's `first_publish_year`).
+- A5: Books with no author are stored as "Unknown" and a missing year is stored as NULL. Records with no title or key are skipped.
+- A6: Open Library's `key` identifies a book, so running the script again updates books instead of duplicating them.
